@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Research · Nadine Soliman</title>
+  <meta name="description" content="Research on circumstellar disks within molecular clouds, VSI turbulence in idealized disks, and dust dynamics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="research-page">
+  <header class="research-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">Nadine Soliman</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </nav>
+    <div class="wrap">
+      <h1>Research</h1>
+      <p class="prose">My research focuses on circumstellar disks within molecular clouds, turbulence in idealized disk simulations, and dust dynamics across different environments.</p>
+      <nav class="research-links" id="research-topics" aria-label="Research topics">
+        <a href="#clouds">Circumstellar disks</a>
+        <a href="#turbulence">VSI simulations</a>
+        <a href="#dust">Dust dynamics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  <section class="explain" id="clouds" aria-labelledby="clouds-heading">
+    <div class="wrap">
+      <p class="section-label">Molecular cloud simulations</p>
+      <h2 id="clouds-heading">Disks and their surrounding clouds</h2>
+      <p class="prose explain-copy">I study how infall and magnetic fields affect the growth and survival of young disks, following a forming star from its parent molecular cloud down to disk scales. In an ideal MHD simulation, we find that the disk rapidly loses mass despite continued infall. We associate this phase of rapid disk depletion with a more ordered magnetic field and stronger Maxwell stresses.</p>
+      <p class="related-papers"><span>Related papers</span> <a href="https://arxiv.org/abs/2612.04150" target="_blank" rel="noopener">Circumstellar disk depletion</a></p>
+      <figure class="figure-frame">
+        <img src="assets/hero_coral_350au.png" alt="Gas density around a young star in the molecular cloud simulation, shown over a 350 au field" width="1920" height="1080" loading="lazy" decoding="async" />
+        <figcaption>A young star and its surroundings in the cloud simulation, shown in gas density over a 350 au field.</figcaption>
+      </figure>
+        <figure class="figure-frame">
+          <img src="assets/cloud_to_disk_coral.png" alt="Gas density around the same young star at five scales, from a cloud one parsec across to a disk region 40 au across" width="1920" height="1461" loading="lazy" decoding="async" />
+          <figcaption>Gas density from cloud scales to the forming disk. The panels show the same young star and viewing direction, with contrast and visibility adjusted at each scale. <a href="assets/cloud_to_disk_coral.png" target="_blank" rel="noopener">View the full size figure</a>.</figcaption>
+        </figure>
+  <div class="scale-zoom project-viewer" id="scales" aria-label="Explore simulation scale and viewing angle">
+    <div class="scale-zoom-inner">
+      <div class="scale-zoom-intro">
+        <p class="section-label">Interactive simulation</p>
+        <h3>Explore the cloud simulation</h3>
+        <p class="prose">Watch the view turn from cloud to disk, then use the sliders to explore. The guided zoom follows the gas angular momentum.</p>
+      </div>
+      <div class="scale-zoom-readout">
+        <div><span>Field of view</span><strong id="scale-label">3.0 pc across</strong></div>
+        <div><span>Viewing angle</span><strong id="incl-label">Following gas</strong></div>
+      </div>
+      <div class="scale-zoom-stage" id="scale-stage">
+        <video class="scale-tour" id="scale-tour" src="assets/guided_cmrmap/tour.mp4" poster="assets/guided_cmrmap/f000.png" muted playsinline preload="none" aria-label="Guided gas density zoom from the cloud to the disk" hidden></video>
+      </div>
+      <div class="scale-zoom-controls">
+        <div class="scale-zoom-row">
+          <span class="row-name">Zoom</span>
+          <input type="range" id="scale-slider" min="0" max="999" step="1" value="0" aria-label="Field of view" />
+          <span class="row-ends">Cloud → Disk</span>
+        </div>
+        <div class="scale-zoom-row">
+          <span class="row-name">Inclination</span>
+          <input type="range" id="incl-slider" min="0" max="16" step="1" value="16" aria-label="Viewing inclination" />
+          <span class="row-ends">Edge on → Face on</span>
+        </div>
+        <p class="scale-status" id="scale-status" role="status" aria-live="polite"></p>
+        <button class="scale-tour-button" id="scale-tour-button" type="button">Play guided zoom</button>
+      </div>
+    </div>
+  </div>
+      <p class="section-action"><a href="#research-topics">Back to research topics</a></p>
+    </div>
+  </section>
+
+  <section class="explain" id="turbulence" aria-labelledby="vsi-heading">
+    <div class="wrap">
+      <p class="section-label">Idealized disk simulations</p>
+      <h2 id="vsi-heading">Idealized disk simulations and the VSI</h2>
+      <p class="prose">I study how dust physics affects the development and evolution of the vertical shear instability in protoplanetary disks.</p>
+      <figure class="figure-frame figure-compact">
+        <img src="assets/vsi_rossby_insets.png" alt="Rossby number relative to Keplerian rotation at two scale heights, with five enlarged regions and a horizontal colourbar" width="2383" height="2383" loading="lazy" decoding="async" />
+        <figcaption>Rossby number relative to Keplerian rotation at z/H = 2 in the VSI simulation. Insets enlarge the marked regions of the disk. <a href="assets/vsi_rossby_insets.png" target="_blank" rel="noopener">View the full size figure</a>.</figcaption>
+      </figure>
+      <p class="section-action"><a href="#research-topics">Back to research topics</a></p>
+    </div>
+  </section>
+
+  <section class="explain" id="dust" aria-labelledby="dust-heading">
+    <div class="wrap">
+      <p class="section-label">Dust dynamics</p>
+      <h2 id="dust-heading">Dust dynamics across environments</h2>
+      <p class="prose">I study how dust motion and grain size affect astrophysical gas. In molecular clouds, we find that radiation can clear dust from around young stars, while changes in grain size alter cloud temperatures and star formation efficiency. In AGN winds, dust forms clumps and filaments that produce variable obscuration. We also show how radiation acting on charged grains can generate seed magnetic fields.</p>
+      <p class="related-papers"><span>Related papers</span> <a href="https://arxiv.org/abs/2406.09602" target="_blank" rel="noopener">Dust evacuation</a> · <a href="https://arxiv.org/abs/2407.09343" target="_blank" rel="noopener">Grain size and cloud evolution</a> · <a href="https://arxiv.org/abs/2210.13517" target="_blank" rel="noopener">AGN winds</a> · <a href="https://arxiv.org/abs/2410.21461" target="_blank" rel="noopener">Dust battery</a></p>
+      <figure class="figure-frame figure-triptych">
+        <div class="dust-map-grid">
+          <div class="dust-map">
+            <a href="assets/gas_cloud_paper.png" target="_blank" rel="noopener" aria-label="View gas surface density at full size"><img src="assets/gas_cloud_paper.png" alt="Projected gas surface density in the same molecular cloud shown in the adjacent dust and ionization maps" width="1826" height="1826" loading="lazy" decoding="async" /></a>
+            <p class="dust-map-label">Gas surface density</p>
+          </div>
+          <div class="dust-map">
+            <a href="assets/dust_cloud_paper.png" target="_blank" rel="noopener" aria-label="View dust surface density at full size"><img src="assets/dust_cloud_paper.png" alt="Projected dust surface density in the same molecular cloud, scaled by the initial dust to gas ratio" width="1826" height="1826" loading="lazy" decoding="async" /></a>
+            <p class="dust-map-label">Dust surface density</p>
+          </div>
+          <div class="dust-map">
+            <a href="assets/ionization_cloud_paper.png" target="_blank" rel="noopener" aria-label="View ionization fraction at full size"><img src="assets/ionization_cloud_paper.png" alt="Projected gas mass weighted mean ionization fraction in the same molecular cloud" width="1826" height="1826" loading="lazy" decoding="async" /></a>
+            <p class="dust-map-label">Ionization fraction</p>
+          </div>
+        </div>
+        <figcaption>Matched views of the same cloud for a maximum grain size of 0.1 μm. Dust is scaled by the initial dust to gas ratio, and ionization is a gas mass weighted mean. Original colour mappings from Figure 1 of <a href="https://arxiv.org/abs/2407.09343" target="_blank" rel="noopener">Thermodynamics of Giant Molecular Clouds</a>. Select a panel to view it at full size.</figcaption>
+      </figure>
+      <p class="section-action"><a href="#research-topics">Back to research topics</a></p>
+    </div>
+  </section>
+
+  <section class="pubs" id="publications">
+    <div class="wrap">
+      <p class="section-label">Publications</p>
+      <h2>Selected papers</h2>
+
+      <ol class="pub-list">
+        <li class="pub-item">
+          <span class="pub-num">01</span>
+          <a class="pub-body" href="https://arxiv.org/abs/2612.04150" target="_blank" rel="noopener">
+            <h3 class="pub-title">Circumstellar Disk Depletion Despite Continued Streamer Infall in Ideal MHD</h3>
+            <p class="pub-meta">Soliman &amp; Hopkins · arXiv:2612.04150 · 2026</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2612.04150" target="_blank" rel="noopener">Abstract</a>
+            <a href="https://arxiv.org/pdf/2612.04150" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-num">02</span>
+          <a class="pub-body" href="https://doi.org/10.3847/1538-4357/adcb39" target="_blank" rel="noopener">
+            <h3 class="pub-title">Dust Battery: A Novel Mechanism for Seed Magnetic Field Generation in the Early Universe</h3>
+            <p class="pub-meta">Soliman, Hopkins &amp; Squire · ApJ, 985, 55 · 2025</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://doi.org/10.3847/1538-4357/adcb39" target="_blank" rel="noopener">Journal</a>
+            <a href="https://arxiv.org/abs/2410.21461" target="_blank" rel="noopener">Abstract</a>
+            <a href="https://arxiv.org/pdf/2410.21461" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-num">03</span>
+          <a class="pub-body" href="https://doi.org/10.3847/1538-4357/ad6ddd" target="_blank" rel="noopener">
+            <h3 class="pub-title">Dust-Evacuated Zones Near Massive Stars: Consequences of Dust Dynamics on Star-forming Regions</h3>
+            <p class="pub-meta">Soliman, Hopkins &amp; Grudić · ApJ · 2024</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://doi.org/10.3847/1538-4357/ad6ddd" target="_blank" rel="noopener">Journal</a>
+            <a href="https://arxiv.org/pdf/2406.09602" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-num">04</span>
+          <a class="pub-body" href="https://arxiv.org/abs/2407.09343" target="_blank" rel="noopener">
+            <h3 class="pub-title">Thermodynamics of Giant Molecular Clouds: The Effects of Dust Grain Size</h3>
+            <p class="pub-meta">Soliman, Hopkins &amp; Grudić · arXiv:2407.09343 · 2024</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2407.09343" target="_blank" rel="noopener">Abstract</a>
+            <a href="https://arxiv.org/pdf/2407.09343" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-num">05</span>
+          <a class="pub-body" href="https://arxiv.org/abs/2408.15326" target="_blank" rel="noopener">
+            <h3 class="pub-title">Are Stars Really Ingesting their Planets? Examining an Alternative Explanation</h3>
+            <p class="pub-meta">Soliman &amp; Hopkins · arXiv:2408.15326 · 2024</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2408.15326" target="_blank" rel="noopener">Abstract</a>
+            <a href="https://arxiv.org/pdf/2408.15326" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-num">06</span>
+          <a class="pub-body" href="https://doi.org/10.1093/mnras/stad2295" target="_blank" rel="noopener">
+            <h3 class="pub-title">Co-Evolution vs. Co-existence: The effect of accretion modelling on black holes and host galaxies</h3>
+            <p class="pub-meta">Soliman, Macciò &amp; Blank · MNRAS · 2023</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://doi.org/10.1093/mnras/stad2295" target="_blank" rel="noopener">Journal</a>
+            <a href="https://academic.oup.com/mnras/article-pdf/525/1/12/51076395/stad2295.pdf" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-num">07</span>
+          <a class="pub-body" href="https://doi.org/10.1093/mnras/stad2460" target="_blank" rel="noopener">
+            <h3 class="pub-title">Dust dynamics in AGN winds: a new mechanism for multiwavelength AGN variability</h3>
+            <p class="pub-meta">Soliman &amp; Hopkins · MNRAS · 2023</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://doi.org/10.1093/mnras/stad2460" target="_blank" rel="noopener">Journal</a>
+            <a href="https://nadinesoliman.github.io/assets/pdf/dust_agn.pdf" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Nadine Soliman · Institute for Advanced Study</span>
+      <span><a href="index.html">Home</a> · <a href="research.html">Research</a> · <a href="index.html#contact">Contact</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/simulation_views.js?v=cmrmap-guided1" defer></script>
+  <script src="scale_viewer.js?v=cmrmap-guided1" defer></script>
+</body>
+</html>

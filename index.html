@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nadine Soliman</title>
+  <meta name="description" content="Nadine Soliman is a NASA Hubble Fellow at the Institute for Advanced Study, studying how stars and their disks form and evolve within molecular clouds." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">Nadine Soliman</a>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-media" aria-hidden="true">
+      <img src="assets/hero_coral_350au.png" alt="" width="1920" height="1080" />
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+
+    <div class="hero-copy">
+      <h1>Nadine Soliman</h1>
+      <p class="lede">NASA Hubble Fellow at the Institute for Advanced Study</p>
+      <p class="sub">I study how stars and their disks form and evolve within molecular clouds.</p>
+      <div class="cta-row">
+        <a class="btn" href="research.html">View research</a>
+        <a class="btn btn-ghost" href="#publications">Selected papers</a>
+      </div>
+    </div>
+
+    <p class="caption-chip">Simulated gas density · 350 au region</p>
+  </header>
+
+  <main>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <figure class="portrait">
+        <img src="assets/prof_pic.jpg" alt="Portrait of Nadine Soliman" />
+        <figcaption>Nadine Soliman · Institute for Advanced Study</figcaption>
+      </figure>
+      <div>
+        <p class="section-label">About</p>
+        <h2>About me</h2>
+        <p class="meta-line">NASA Hubble Fellow · Institute for Advanced Study</p>
+        <div class="prose">
+          <p>I study how protoplanetary disks form and evolve, and what sets the initial conditions for planet formation. My work combines idealized models with simulations that follow individual stars and disks within molecular clouds.</p>
+          <p>I completed my PhD at Caltech with Phil Hopkins, studying dust dynamics in molecular clouds and winds from active galactic nuclei.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="explain" id="research">
+    <div class="wrap">
+      <p class="section-label">Research</p>
+      <h2>Disks and their surrounding clouds</h2>
+      <p class="prose explain-copy">Young disks are fed by infalling gas filaments called streamers, which carry gas and angular momentum from their parent clouds. I study how this infall influences disk growth and accretion onto the star.</p>
+        <figure class="figure-frame">
+          <img src="assets/cloud_to_disk_coral.png" alt="Gas density around the same young star at five scales, from a cloud one parsec across to a disk region 40 au across" width="1920" height="1461" loading="lazy" decoding="async" />
+          <figcaption>Gas density from cloud scales to the forming disk. The panels show the same young star and viewing direction, with contrast and visibility adjusted at each scale. <a href="assets/cloud_to_disk_coral.png" target="_blank" rel="noopener">View the full size figure</a>.</figcaption>
+        </figure>
+      <p class="section-action"><a class="btn" href="research.html">Explore my research</a></p>
+      <div class="research-cards" aria-label="Research topics">
+        <a class="research-card" href="research.html#clouds">
+          <div class="research-card-image"><img src="assets/topic_circumstellar.png" alt="Coral gas density rendering of a circumstellar disk" width="640" height="640" loading="lazy" decoding="async" /></div>
+          <div class="research-card-copy">
+            <h3>Circumstellar disks</h3>
+            <p>Stars and disks within molecular clouds.</p>
+          </div>
+        </a>
+        <a class="research-card" href="research.html#dust">
+          <div class="research-card-image"><img src="assets/topic_dust.png" alt="Projected dust surface density in a simulated molecular cloud" width="960" height="960" loading="lazy" decoding="async" /></div>
+          <div class="research-card-copy">
+            <h3>Dust dynamics</h3>
+            <p>Dust structure and its interaction with gas.</p>
+          </div>
+        </a>
+        <a class="research-card research-card-vsi" href="research.html#turbulence">
+          <div class="research-card-image"><img src="assets/topic_vsi_3d.png" alt="Three dimensional cutaway of a simulated disk, coloured by vertical gas velocity" width="1200" height="600" loading="lazy" decoding="async" /></div>
+          <div class="research-card-copy">
+            <h3>Vertical shear instability</h3>
+            <p>Dust physics and the evolution of disk turbulence.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pubs" id="publications">
+    <div class="wrap">
+      <p class="section-label">Publications</p>
+      <h2>Selected papers</h2>
+
+      <ol class="pub-list">
+        <li class="pub-item">
+          <span class="pub-num">01</span>
+          <a class="pub-body" href="https://arxiv.org/abs/2612.04150" target="_blank" rel="noopener">
+            <h3 class="pub-title">Circumstellar Disk Depletion Despite Continued Streamer Infall in Ideal MHD</h3>
+            <p class="pub-meta">Soliman &amp; Hopkins · arXiv:2612.04150 · 2026</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2612.04150" target="_blank" rel="noopener">Abstract</a>
+            <a href="https://arxiv.org/pdf/2612.04150" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-num">02</span>
+          <a class="pub-body" href="https://doi.org/10.3847/1538-4357/adcb39" target="_blank" rel="noopener">
+            <h3 class="pub-title">Dust Battery: A Novel Mechanism for Seed Magnetic Field Generation in the Early Universe</h3>
+            <p class="pub-meta">Soliman, Hopkins &amp; Squire · ApJ, 985, 55 · 2025</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://doi.org/10.3847/1538-4357/adcb39" target="_blank" rel="noopener">Journal</a>
+            <a href="https://arxiv.org/abs/2410.21461" target="_blank" rel="noopener">Abstract</a>
+            <a href="https://arxiv.org/pdf/2410.21461" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-num">03</span>
+          <a class="pub-body" href="https://doi.org/10.3847/1538-4357/ad6ddd" target="_blank" rel="noopener">
+            <h3 class="pub-title">Dust-Evacuated Zones Near Massive Stars: Consequences of Dust Dynamics on Star-forming Regions</h3>
+            <p class="pub-meta">Soliman, Hopkins &amp; Grudić · ApJ · 2024</p>
+          </a>
+          <div class="pub-actions">
+            <a href="https://doi.org/10.3847/1538-4357/ad6ddd" target="_blank" rel="noopener">Journal</a>
+            <a href="https://arxiv.org/pdf/2406.09602" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </li>
+      </ol>
+      <p class="section-action"><a href="research.html#publications">More papers and research</a></p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="section-label">Contact</p>
+      <h2>Get in touch</h2>
+      <p class="prose"><a href="mailto:nsoliman@ias.edu">nsoliman@ias.edu</a></p>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Nadine Soliman · Institute for Advanced Study</span>
+      <span><a href="index.html">Home</a> · <a href="research.html">Research</a> · <a href="index.html#contact">Contact</a></span>
+    </div>
+  </footer>
+</body>
+</html>
