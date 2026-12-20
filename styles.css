@@ -638,3 +638,21 @@
     }
 
     .research-page .prose { max-width: none; }
+
+/* Dust abundance map, with the paper panels retained below. */
+.research-page .dust-ratio-feature {max-width:640px;background:#000}
+.dust-ratio-feature>a {display:block}
+.dust-ratio-legend {padding:1rem 1rem .7rem;background:#000;font-family:var(--serif-body)}
+.dust-ratio-legend-heading {display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.55rem;font-size:.82rem;line-height:1.4;color:var(--ink-muted)}
+.dust-ratio-legend-heading span:last-child {white-space:nowrap}
+.dust-ratio-feature .dust-ratio-scale {width:100%;height:18px}
+.dust-ratio-ticks {position:relative;height:1.65rem;font-size:.8rem;margin-top:.25rem}
+.dust-ratio-ticks span {position:absolute;top:0}
+.dust-ratio-ticks span:nth-child(2) {left:50%;transform:translateX(-50%)}
+.dust-ratio-ticks span:last-child {right:0}
+.dust-ratio-directions {display:flex;justify-content:space-between;font-size:.8rem;color:var(--ink-muted)}
+.dust-paper-maps {max-width:960px;margin:1.25rem auto 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1rem 0}
+.dust-paper-maps summary {cursor:pointer;color:var(--ink-muted);font-size:.95rem;line-height:1.5}
+.dust-paper-maps summary:hover {color:var(--ink)}
+.dust-paper-maps[open] {padding-bottom:1.5rem}
+@media(max-width:520px){.dust-ratio-legend {padding:.85rem .7rem .6rem}.dust-ratio-legend-heading {font-size:.75rem;gap:.6rem}.dust-ratio-ticks,.dust-ratio-directions {font-size:.75rem}}
