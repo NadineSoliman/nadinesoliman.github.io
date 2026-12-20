@@ -540,6 +540,8 @@
       .scale-zoom-stage { width: min(420px, 100%); }
     }
     @media (max-width: 520px) {
+      .hero .nav-brand { display: none; }
+      .hero .nav-links { margin-left: auto; }
       .nav { gap: 0.5rem; flex-wrap: wrap; }
       .nav-links { gap: 1rem; }
       .scale-zoom-row .row-ends { display: none; }

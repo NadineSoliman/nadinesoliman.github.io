@@ -1,0 +1,11 @@
+
+.depletion-summary {border-top:1px solid var(--line);padding-top:3rem;margin-top:3rem}
+.depletion-summary>h3 {font:500 clamp(2rem,4vw,3rem)/1.12 var(--serif-display);margin:0 0 1rem}
+.depletion-summary>.prose {max-width:85ch}
+.depletion-figure {max-width:1000px;margin:1.5rem auto 2rem}
+.depletion-figure img {display:block;width:100%;height:auto}
+.depletion-figure figcaption {color:var(--ink-muted);font-size:.85rem;line-height:1.6;margin-top:1rem}
+.depletion-diagnostics>h4 {font:500 1.8rem/1.2 var(--serif-display);margin:2rem 0 1rem}
+.depletion-diagnostics [hidden] {display:none}
+.transport-components [hidden] {display:none}
+.stress-mode-controls {order:-1;flex-wrap:wrap}

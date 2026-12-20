@@ -8,7 +8,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261220" />
+  <link rel="stylesheet" href="circumstellar.css?v=20261219-caption" />
+  <link rel="stylesheet" href="depletion-summary.css" />
+  <link rel="stylesheet" href="mobile.css?v=1" />
 </head>
 <body class="research-page">
   <header class="research-header" id="top">
@@ -34,17 +37,23 @@
   <main>
   <section class="explain" id="clouds" aria-labelledby="clouds-heading">
     <div class="wrap">
-      <p class="section-label">Molecular cloud simulations</p>
-      <h2 id="clouds-heading">Disks and their surrounding clouds</h2>
-      <p class="prose explain-copy">I study how infall and magnetic fields affect the growth and survival of young disks, following a forming star from its parent molecular cloud down to disk scales. In an ideal MHD simulation, we find that the disk rapidly loses mass despite continued infall. We associate this phase of rapid disk depletion with a more ordered magnetic field and stronger Maxwell stresses.</p>
-      <p class="related-papers"><span>Related papers</span> <a href="https://arxiv.org/abs/2612.04150" target="_blank" rel="noopener">Circumstellar disk depletion</a></p>
+      <div class="study-heading">
+        <p class="section-label">Circumstellar Disks I · A visual summary</p>
+        <h2 id="clouds-heading">A disk can keep being fed.<br><em>And still lose its mass.</em></h2>
+        <p class="study-deck">Following a young star from its parent cloud to its disk reveals how infall, turbulence, and magnetic fields shape the disk’s survival.</p>
+        <p class="study-byline">Nadine H. Soliman &amp; Philip F. Hopkins <span>·</span> <a href="https://arxiv.org/abs/2612.04150" target="_blank" rel="noopener">Read the paper ↗</a></p>
+      </div>
+      <div class="earlier-views" id="cloud-views">
+        <p class="story-number">01 / From the cloud to the disk</p>
+        <h3>The disk in its wider environment</h3>
+        <p class="prose">Follow the gas from the surrounding cloud into the young star’s compact disk.</p>
       <figure class="figure-frame">
-        <img src="assets/hero_coral_350au.png" alt="Gas density around a young star in the molecular cloud simulation, shown over a 350 au field" width="1920" height="1080" loading="lazy" decoding="async" />
-        <figcaption>A young star and its surroundings in the cloud simulation, shown in gas density over a 350 au field.</figcaption>
+        <a class="figure-enlarge" href="assets/hero_coral_350au.png" target="_blank" rel="noopener" aria-label="Open figure at full size"><img src="assets/hero_coral_350au.png" alt="Gas density around a young star in the molecular cloud simulation, shown over a 350 au field" width="1920" height="1080" loading="lazy" decoding="async" /></a>
+        <figcaption>Gas around the young star in a region 350 au across.</figcaption>
       </figure>
         <figure class="figure-frame">
-          <img src="assets/cloud_to_disk_coral.png" alt="Gas density around the same young star at five scales, from a cloud one parsec across to a disk region 40 au across" width="1920" height="1461" loading="lazy" decoding="async" />
-          <figcaption>Gas density from cloud scales to the forming disk. The panels show the same young star and viewing direction, with contrast and visibility adjusted at each scale. <a href="assets/cloud_to_disk_coral.png" target="_blank" rel="noopener">View the full size figure</a>.</figcaption>
+          <a class="figure-enlarge" href="assets/cloud_to_disk_coral.png" target="_blank" rel="noopener" aria-label="Open figure at full size"><img src="assets/cloud_to_disk_coral.png" alt="Gas density around the same young star at five scales, from a cloud one parsec across to a disk region 40 au across" width="1920" height="1461" loading="lazy" decoding="async" /></a>
+          <figcaption>The same young star at five scales, from its parent cloud to a disk region 40 au across. <a href="assets/cloud_to_disk_coral.png" target="_blank" rel="noopener">View the full size figure</a>.</figcaption>
         </figure>
   <div class="scale-zoom project-viewer" id="scales" aria-label="Explore simulation scale and viewing angle">
     <div class="scale-zoom-inner">
@@ -75,6 +84,98 @@
       </div>
     </div>
   </div>
+      </div>
+      <div class="field-story" id="magnetic-fields">
+        <div class="story-copy">
+          <p class="story-number">02 / Magnetic field geometry</p>
+          <h3>A disk connected<br>to its surroundings</h3>
+          <p>Streams from the surrounding cloud feed the disk and stir turbulence where they meet its edge.</p>
+          <p>This turbulence keeps the magnetic field disordered, helping the disk survive for about 20,000 years.</p>
+          <p class="reading-hint">The curves trace the magnetic field through the glowing gas. Explore different scales and times below.</p>
+          <div class="field-legend"><span><i class="gold"></i>Negative B<sub>φ</sub></span><span><i class="violet"></i>Positive B<sub>φ</sub></span></div>
+          <p class="small-note">The colors show opposite directions of the magnetic field around the disk.</p>
+        </div>
+        <figure class="field-figure">
+          <div class="field-image-wrap"><a id="field-full" href="assets/circumstellar/field_1250_100.png" target="_blank" rel="noopener" aria-label="Open magnetic-field view at full size"><img id="field-image" src="assets/circumstellar/field_1250_100.png" width="1000" height="1000" alt="Gas density and magnetic-field lines around the young star, 86.5 kyr after sink formation, 100 au across" /></a><span class="image-readout" id="field-scale">100 au across</span></div>
+          <div class="figure-controls" role="group" aria-label="Magnetic-field view width">
+            <button type="button" data-span="1295" aria-pressed="false">1,300 au</button><button type="button" data-span="300" aria-pressed="false">300 au</button><button type="button" data-span="100" aria-pressed="true">100 au</button><button type="button" data-span="40" aria-pressed="false">40 au</button>
+          </div>
+          <div class="snapshot-control"><label for="field-time">Time <output id="field-snapshot" for="field-time">86.5 kyr</output></label><input id="field-time" type="range" min="0" max="3" step="1" value="2" aria-label="Time since sink formation" aria-valuetext="86.5 kyr since sink formation"/><span>Earlier → Later</span></div>
+          <figcaption id="field-caption" aria-live="polite">Time since sink formation · 1 kyr = 1,000 years.</figcaption>
+        </figure>
+      </div>
+      <div class="study-findings" aria-label="Main results of the simulation">
+        <div><strong>~0.1 au</strong><span>Spatial resolution in the dense disk</span></div>
+        <div><strong>~20,000 yr</strong><span>Duration of the higher-mass disk phase</span></div>
+        <div><strong>10× less mass</strong><span>Disk depletion in less than ~1,000 years</span></div>
+      </div>
+      <div class="transport-overview" id="transport">
+        <p class="story-number">03 / Transport and depletion</p>
+        <h3>How quickly can the disk change?</h3>
+        <p class="prose">Magnetic fields and gas motions redistribute the disk’s angular momentum. The colors show an estimated transport time in local orbits. Fewer orbits mean faster change.</p>
+        <div class="transport-toolbar">
+          <div><strong>Estimated transport time</strong><span>40 au across · time since sink formation</span></div>
+          <div class="figure-controls" role="group" aria-label="Transport overview time since sink formation">
+            <button type="button" data-transport-time="1250" aria-pressed="true">86.5 kyr</button>
+            <button type="button" data-transport-time="1300" aria-pressed="false">91.4 kyr</button>
+          </div>
+        </div>
+        <figure class="transport-figure">
+          <a id="transport-full" href="assets/circumstellar/transport_1250_annotated.png?v=20261219-caption" target="_blank" rel="noopener" aria-label="Open annotated transport overview at full size"><img id="transport-image" src="assets/circumstellar/transport_1250_annotated.png?v=20261219-caption" width="1600" height="1500" alt="Annotated 40 au disk at 86.5 kyr since sink formation. Pink and purple indicate outward angular-momentum transport; blue and green indicate inward transport. Color saturation represents estimated transport time in local orbital periods." loading="lazy" /></a>
+          <figcaption id="transport-caption" aria-live="polite">The estimate combines magnetic stresses and stresses from gas motions.</figcaption>
+        </figure>
+        <div class="transport-mobile-key"><p><strong>Read the colors</strong> · ≤1 orbit is fast; the scale continues through 10 and 100 to ≥1,000 orbits.</p><p><span class="transport-pink">Pink / purple:</span> angular momentum moves outward, which helps gas move inward.</p><p><span class="transport-green">Blue / green:</span> angular momentum moves inward, the opposite transport direction.</p><p>Select the figure to enlarge its annotations.</p></div>
+        <details class="transport-method"><summary>How is the orbital estimate calculated?</summary><p>We first sum the three signed radial stresses, allowing opposing contributions to cancel. The estimated number of orbits is |N<sub>orb</sub>| = ⟨ρ⟩<sub>V</sub> ⟨v<sub>φ</sub>⟩<sub>m</sub>² / (2π |τ<sub>Rφ,total</sub>|).</p><dl class="orbital-definitions"><dt>|N<sub>orb</sub>|</dt><dd>The estimated transport time divided by the local orbital period: roughly how many orbits angular-momentum redistribution takes.</dd><dt>⟨ρ⟩<sub>V</sub></dt><dd>The volume-weighted mean gas density.</dd><dt>⟨v<sub>φ</sub>⟩<sub>m</sub></dt><dd>The mass-weighted mean azimuthal velocity, the motion around the disk’s rotation axis.</dd><dt>τ<sub>Rφ,total</sub></dt><dd>The signed sum of the mean Maxwell, fluctuating Maxwell, and Reynolds stresses. R denotes the radial direction and φ the azimuthal direction. This stress describes radial transport of angular momentum; absolute-value bars give its magnitude.</dd></dl></details>
+        <section class="transport-components" aria-labelledby="components-heading"><h3 id="components-heading">What drives the transport?</h3><p class="components-intro">By 91.4 kyr, the more ordered magnetic field dominates transport near the disk’s central plane. It carries angular momentum outward, helping gas move inward.</p>
+<div class="stress-story" id="transport-component-view"><div class="figure-controls stress-mode-controls" role="group" aria-label="Stress components to display">
+            <button type="button" data-stress-mode="combined" aria-pressed="true" aria-controls="stress-combined">Magnetic vs gas motions</button>
+            <button type="button" data-stress-mode="separate" aria-pressed="false" aria-controls="stress-separate-figure stress-separate-key">Separate components</button>
+          </div>
+          <figure class="stress-figure" id="stress-combined">
+            <a class="stress-desktop" href="assets/circumstellar/stress_combined_40au.png?v=combined1" target="_blank" rel="noopener" aria-label="Open magnetic and hydrodynamic stress comparison at full size"><img src="assets/circumstellar/stress_combined_40au.png?v=combined1" width="2864" height="2208" alt="Two rows compare combined Maxwell magnetic stress and Reynolds stress from gas motions at 86.5, 91.4 and 92.6 kyr since sink formation. Each panel spans 40 au." loading="lazy" /></a><div class="mobile-stress"><div class="mobile-epoch-controls figure-controls" role="group" aria-label="Comparison time"><button type="button" data-epoch="0" aria-pressed="true" aria-controls="mobile-combined-40">86.5 kyr</button><button type="button" data-epoch="1" aria-pressed="false" aria-controls="mobile-combined-40">91.4 kyr</button><button type="button" data-epoch="2" aria-pressed="false" aria-controls="mobile-combined-40">92.6 kyr</button></div><p class="mobile-swipe-hint">Swipe between times or choose an epoch above.</p><div class="mobile-stress-track" id="mobile-combined-40" role="region" aria-label="Stress comparison across time" tabindex="0"><div class="mobile-stress-card"><a href="assets/circumstellar/stress_combined_40au.png" target="_blank" rel="noopener" aria-label="Open the full comparison"><img src="assets/circumstellar/stress_combined_40au_1250_mobile.png" alt="Combined magnetic and Reynolds stresses at 86.5 kyr since sink formation, 40 au across." width="896" height="2176" loading="lazy" /></a></div><div class="mobile-stress-card"><a href="assets/circumstellar/stress_combined_40au.png" target="_blank" rel="noopener" aria-label="Open the full comparison"><img src="assets/circumstellar/stress_combined_40au_1300_mobile.png" alt="Combined magnetic and Reynolds stresses at 91.4 kyr since sink formation, 40 au across." width="896" height="2176" loading="lazy" /></a></div><div class="mobile-stress-card"><a href="assets/circumstellar/stress_combined_40au.png" target="_blank" rel="noopener" aria-label="Open the full comparison"><img src="assets/circumstellar/stress_combined_40au_1312_mobile.png" alt="Combined magnetic and Reynolds stresses at 92.6 kyr since sink formation, 40 au across." width="896" height="2176" loading="lazy" /></a></div></div></div>
+            <figcaption>Magnetic stress combines both Maxwell components. Reynolds stress traces transport by gas motions. All panels span 40 au and share one color scale.</figcaption>
+          </figure>
+          <div class="story-copy" id="stress-separate-key" hidden>          <dl class="stress-key">
+            <div><dt>Mean Maxwell</dt><dd>Transport by the average magnetic field.</dd></div>
+            <div><dt>Fluctuating Maxwell</dt><dd>Transport by fluctuations in the magnetic field.</dd></div>
+            <div><dt>Reynolds</dt><dd>Transport by correlated fluctuations in gas motion.</dd></div>
+          </dl>
+          <p class="small-note">The 40 au and 300 au views use different color limits, shown beneath each figure.</p>
+        </div>
+        <figure class="stress-figure" id="stress-separate-figure" hidden>
+          <div class="stress-toolbar"><span id="stress-label">The inner disk</span><div class="figure-controls" role="group" aria-label="Stress view width"><button type="button" data-stress="300" aria-pressed="false">300 au</button><button type="button" data-stress="40" aria-pressed="true">40 au</button></div></div>
+          <a class="stress-desktop" id="stress-full" href="assets/circumstellar/stress_40au.png?v=three-epochs" target="_blank" rel="noopener" aria-label="Open stress comparison at full size"><img id="stress-image" src="assets/circumstellar/stress_40au.png?v=three-epochs" alt="40 au stress comparison: 86.5, 91.4 and 92.6 kyr since sink formation in columns, with mean Maxwell, fluctuating Maxwell and Reynolds stresses in rows" loading="lazy" /></a><div class="mobile-stress" data-mobile-stress-width="40"><div class="mobile-epoch-controls figure-controls" role="group" aria-label="Comparison time"><button type="button" data-epoch="0" aria-pressed="true" aria-controls="mobile-separate-40">86.5 kyr</button><button type="button" data-epoch="1" aria-pressed="false" aria-controls="mobile-separate-40">91.4 kyr</button><button type="button" data-epoch="2" aria-pressed="false" aria-controls="mobile-separate-40">92.6 kyr</button></div><p class="mobile-swipe-hint">Swipe between times or choose an epoch above.</p><div class="mobile-stress-track" id="mobile-separate-40" role="region" aria-label="Stress comparison across time" tabindex="0"><div class="mobile-stress-card"><a href="assets/circumstellar/stress_40au.png" target="_blank" rel="noopener" aria-label="Open the full comparison"><img src="assets/circumstellar/stress_separate_40au_1250_mobile.png" alt="Mean Maxwell, fluctuating Maxwell and Reynolds stresses at 86.5 kyr since sink formation, 40 au across." width="896" height="3040" loading="lazy" /></a></div><div class="mobile-stress-card"><a href="assets/circumstellar/stress_40au.png" target="_blank" rel="noopener" aria-label="Open the full comparison"><img src="assets/circumstellar/stress_separate_40au_1300_mobile.png" alt="Mean Maxwell, fluctuating Maxwell and Reynolds stresses at 91.4 kyr since sink formation, 40 au across." width="896" height="3040" loading="lazy" /></a></div><div class="mobile-stress-card"><a href="assets/circumstellar/stress_40au.png" target="_blank" rel="noopener" aria-label="Open the full comparison"><img src="assets/circumstellar/stress_separate_40au_1312_mobile.png" alt="Mean Maxwell, fluctuating Maxwell and Reynolds stresses at 92.6 kyr since sink formation, 40 au across." width="896" height="3040" loading="lazy" /></a></div></div></div><div class="mobile-stress" data-mobile-stress-width="300" hidden><div class="mobile-epoch-controls figure-controls" role="group" aria-label="Comparison time"><button type="button" data-epoch="0" aria-pressed="true" aria-controls="mobile-separate-300">86.5 kyr</button><button type="button" data-epoch="1" aria-pressed="false" aria-controls="mobile-separate-300">91.4 kyr</button></div><p class="mobile-swipe-hint">Swipe between times or choose an epoch above.</p><div class="mobile-stress-track" id="mobile-separate-300" role="region" aria-label="Stress comparison across time" tabindex="0"><div class="mobile-stress-card"><a href="assets/circumstellar/stress_300au.png" target="_blank" rel="noopener" aria-label="Open the full comparison"><img src="assets/circumstellar/stress_separate_300au_1250_mobile.png" alt="Mean Maxwell, fluctuating Maxwell and Reynolds stresses at 86.5 kyr since sink formation, 300 au across." width="896" height="3040" loading="lazy" /></a></div><div class="mobile-stress-card"><a href="assets/circumstellar/stress_300au.png" target="_blank" rel="noopener" aria-label="Open the full comparison"><img src="assets/circumstellar/stress_separate_300au_1300_mobile.png" alt="Mean Maxwell, fluctuating Maxwell and Reynolds stresses at 91.4 kyr since sink formation, 300 au across." width="896" height="3040" loading="lazy" /></a></div></div></div>
+          <figcaption id="stress-caption" aria-live="polite">Each panel spans 40 au. The white frame highlights transport by the mean magnetic field at 91.4 kyr.</figcaption>
+        </figure>
+      </div>
+</section>
+      </div>
+      <section class="depletion-summary" id="depletion-summary" aria-labelledby="depletion-heading">
+        <p class="story-number">04 / The disk responds</p>
+        <h3 id="depletion-heading">The disk drains while gas keeps arriving</h3>
+        <p class="prose">Around 92 to 93 kyr, the disk rapidly loses mass even as fresh gas continues to arrive.</p>
+        <figure class="depletion-figure">
+          <a href="assets/circumstellar/depletion_mass_supply.png?v=sphere-copy" target="_blank" rel="noopener" aria-label="Open disk mass and infall history at full size"><picture><source media="(max-width:600px)" srcset="assets/circumstellar/depletion_mass_supply_mobile.png?v=1"><img src="assets/circumstellar/depletion_mass_supply.png?v=sphere-copy" width="1920" height="1408" loading="lazy" alt="Disk mass drops sharply around 92 to 93 kyr. A line shows net inward gas flow through a 100 au sphere throughout the depletion event." /></picture></a>
+          <figcaption>The white marker shows 92.6 kyr. Net inflow is measured through a sphere 100 au from the star, subtracting outward flow from inward flow.</figcaption>
+        </figure>
+        <div class="depletion-diagnostics">
+          <h4>What changes in the angular momentum?</h4>
+          <div class="figure-controls" role="group" aria-label="Angular momentum explanation">
+            <button type="button" data-depletion-view="j" aria-pressed="true" aria-controls="depletion-j">Specific angular momentum</button>
+            <button type="button" data-depletion-view="flux" aria-pressed="false" aria-controls="depletion-flux">Flux balance</button>
+          </div>
+          <figure class="depletion-figure" id="depletion-j">
+            <a href="assets/circumstellar/depletion_specific_j.png?v=selected8-copy" target="_blank" rel="noopener" aria-label="Open specific angular momentum comparison at full size"><picture><source media="(max-width:600px)" srcset="assets/circumstellar/depletion_specific_j_mobile.png?v=1"><img src="assets/circumstellar/depletion_specific_j.png?v=selected8-copy" width="2080" height="1040" loading="lazy" alt="Eight selected profiles from 86.5 to 96.3 kyr follow specific angular momentum through the disk mass decline, with closer sampling during rapid depletion." /></picture></a>
+            <figcaption>Specific angular momentum is angular momentum per unit mass. Near 10 au, its component along the disk axis falls to about a quarter of the circular orbit value at 93.0 kyr, then partly recovers.</figcaption>
+          </figure>
+          <figure class="depletion-figure" id="depletion-flux" hidden>
+            <a href="assets/circumstellar/depletion_flux_balance.png?v=lines28-copy" target="_blank" rel="noopener" aria-label="Open angular momentum flux comparison at full size"><picture><source media="(max-width:600px)" srcset="assets/circumstellar/depletion_flux_balance_mobile.png?v=1"><img src="assets/circumstellar/depletion_flux_balance.png?v=lines28-copy" width="2080" height="1040" loading="lazy" alt="Lines connect 28 measurements of inward gas transport and outward magnetic transport of angular momentum through cylinders at 30 and 100 au." /></picture></a>
+            <figcaption>Gas brings angular momentum inward while magnetic stresses carry it outward. Percentages compare the two contributions at the highlighted times.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <div class="study-takeaway"><p class="story-number">The picture that emerges</p><p>Continued infall does not guarantee a long-lived disk. In this ideal-MHD simulation, turbulence delays depletion, but the disk cannot retain its earlier mass once ordered magnetic stresses develop.</p><a href="https://arxiv.org/abs/2612.04150" target="_blank" rel="noopener">Circumstellar Disk Depletion Despite Continued Streamer Infall in Ideal MHD ↗</a></div>
+      <details class="study-methods"><summary>About the simulation</summary><p>We follow a forming star in a cloud of 2,000 solar masses using STARFORGE and GIZMO, resolving the dense disk to about 0.1 au. The simulation assumes ideal MHD, in which gas and magnetic field move together. It omits radiation transport, heating by the young star, and stellar jets and winds.</p></details>
       <p class="section-action"><a href="#research-topics">Back to research topics</a></p>
     </div>
   </section>
@@ -85,7 +186,7 @@
       <h2 id="vsi-heading">Idealized disk simulations and the VSI</h2>
       <p class="prose">I study how dust physics affects the development and evolution of the vertical shear instability in protoplanetary disks.</p>
       <figure class="figure-frame figure-compact">
-        <img src="assets/vsi_rossby_insets.png" alt="Rossby number relative to Keplerian rotation at two scale heights, with five enlarged regions and a horizontal colourbar" width="2383" height="2383" loading="lazy" decoding="async" />
+        <a class="figure-enlarge" href="assets/vsi_rossby_insets.png" target="_blank" rel="noopener" aria-label="Open figure at full size"><img src="assets/vsi_rossby_insets.png" alt="Rossby number relative to Keplerian rotation at two scale heights, with five enlarged regions and a horizontal colourbar" width="2383" height="2383" loading="lazy" decoding="async" /></a>
         <figcaption>Rossby number relative to Keplerian rotation at z/H = 2 in the VSI simulation. Insets enlarge the marked regions of the disk. <a href="assets/vsi_rossby_insets.png" target="_blank" rel="noopener">View the full size figure</a>.</figcaption>
       </figure>
       <p class="section-action"><a href="#research-topics">Back to research topics</a></p>
@@ -217,5 +318,8 @@
 
   <script src="assets/simulation_views.js?v=cmrmap-guided1" defer></script>
   <script src="scale_viewer.js?v=cmrmap-guided1" defer></script>
+  <script src="circumstellar.js?v=copy-pass" defer></script>
+  <script src="depletion-summary.js" defer></script>
+  <script src="mobile.js?v=1" defer></script>
 </body>
 </html>
